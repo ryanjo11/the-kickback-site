@@ -105,7 +105,7 @@ const days: Day[] = [
       {
         code: "T-04",
         name: "The Kickback Concert · GA",
-        price: "$30",
+        price: "$5",
         window: "7:00 PM – 11:00 PM",
         includes: [
           "General admission concert access",
@@ -119,7 +119,7 @@ const days: Day[] = [
       {
         code: "T-05",
         name: "The Kickback Concert · VIP",
-        price: "$40",
+        price: "$15",
         window: "7:00 PM – 11:00 PM",
         includes: [
           "VIP concert access",
@@ -371,12 +371,12 @@ const matrixTiers: MatrixTier[] = [
     ticketUrl: "https://www.universe.com/events/the-kickback-tickets-PC17LZ",
   },
   {
-    code: "T-04", day: "SUN", dayDate: "12.13", name: "The Kickback Concert · GA", price: "$30",
+    code: "T-04", day: "SUN", dayDate: "12.13", name: "The Kickback Concert · GA", price: "$5",
     window: "7p–11p", accent: "hot",
     features: { gamingLounge: true, headshots: true, vendors: true, concertGA: true },
   },
   {
-    code: "T-05", day: "SUN", dayDate: "12.13", name: "The Kickback Concert · VIP", price: "$40",
+    code: "T-05", day: "SUN", dayDate: "12.13", name: "The Kickback Concert · VIP", price: "$15",
     window: "7p–11p", accent: "hot",
     features: { gamingLounge: true, headshots: true, vendors: true, concertVIP: true },
   },
