@@ -17,6 +17,7 @@ type Tier = {
   venue: string;
   accent: "ice" | "hot";
   ticketUrl?: string;
+  disclaimer?: string;
 };
 
 const tiers: Tier[] = [
@@ -63,6 +64,7 @@ const tiers: Tier[] = [
     venue: "The Tabernacle",
     accent: "hot",
     ticketUrl: "https://www.ticketmaster.com/event/0E0065848B1B513A",
+    disclaimer: "Ticket fees not included",
   },
   {
     day: "SUN",
@@ -74,6 +76,7 @@ const tiers: Tier[] = [
     venue: "The Tabernacle",
     accent: "hot",
     ticketUrl: "https://www.ticketmaster.com/event/0E0065848B1B513A",
+    disclaimer: "Ticket fees not included",
   },
 ];
 
@@ -171,6 +174,11 @@ export default function HomeTickets() {
                     <span className="font-mono text-[9px] uppercase tracking-widest text-red font-bold">
                       ● ON SALE SOON
                     </span>
+                  )}
+                  {t.disclaimer && (
+                    <div className="mt-2 font-mono text-[9px] uppercase tracking-widest text-ink/50 text-center">
+                      * {t.disclaimer}
+                    </div>
                   )}
                 </div>
               </div>

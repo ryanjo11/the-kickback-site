@@ -113,6 +113,7 @@ const days: Day[] = [
           "Gaming lounge access",
           "Creator headshots",
           "Streetwear + sneaker vendors",
+          "Ticket fees not included",
         ],
         accent: "hot",
         ticketUrl: "https://www.ticketmaster.com/event/0E0065848B1B513A",
@@ -128,6 +129,7 @@ const days: Day[] = [
           "Gaming lounge access",
           "Creator headshots",
           "Streetwear + sneaker vendors",
+          "Ticket fees not included",
         ],
         accent: "hot",
         ticketUrl: "https://www.ticketmaster.com/event/0E0065848B1B513A",
@@ -350,6 +352,7 @@ type MatrixTier = {
   best?: boolean;
   features: Record<string, boolean>;
   ticketUrl?: string;
+  disclaimer?: string;
 };
 
 const matrixTiers: MatrixTier[] = [
@@ -376,12 +379,14 @@ const matrixTiers: MatrixTier[] = [
     window: "7p–11p", accent: "hot",
     features: { gamingLounge: true, headshots: true, vendors: true, concertGA: true },
     ticketUrl: "https://www.ticketmaster.com/event/0E0065848B1B513A",
+    disclaimer: "Ticket fees not included",
   },
   {
     code: "T-05", day: "SUN", dayDate: "12.13", name: "GA Balcony Seated Ticket", price: "$15",
     window: "7p–11p", accent: "hot",
     features: { gamingLounge: true, headshots: true, vendors: true, concertVIP: true },
     ticketUrl: "https://www.ticketmaster.com/event/0E0065848B1B513A",
+    disclaimer: "Ticket fees not included",
   },
 ];
 
@@ -498,6 +503,11 @@ function TicketMatrixMobile() {
                 <span className="font-mono text-[9px] uppercase tracking-widest text-red font-bold">
                   ● ON SALE SOON
                 </span>
+              )}
+              {t.disclaimer && (
+                <div className="mt-2 font-mono text-[9px] uppercase tracking-widest text-ink/50 text-center">
+                  * {t.disclaimer}
+                </div>
               )}
             </div>
           </div>
@@ -641,6 +651,11 @@ function TicketMatrix() {
                     <span className="font-mono text-[9px] uppercase tracking-widest text-[#D9252A]">
                       ● ON SALE SOON
                     </span>
+                  )}
+                  {t.disclaimer && (
+                    <div className="mt-1.5 font-mono text-[8px] uppercase tracking-widest text-frost/45">
+                      * {t.disclaimer}
+                    </div>
                   )}
                 </td>
               );

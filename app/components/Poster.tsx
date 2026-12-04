@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 /**
- * Weekend Events poster section — cream paper frame, cyan tape sticker,
+ * Concert lineup poster section — cream paper frame, cyan tape sticker,
  * red hard-shadow offset. Drops between Hero and Programming.
  */
 export default function Poster() {
@@ -10,10 +10,10 @@ export default function Poster() {
       <div className="relative max-w-5xl mx-auto px-6 md:px-10">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-10">
           <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-red">
-            ● weekend events · poster
+            ● concert · lineup
           </div>
           <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-frost/50">
-            Dec 11–13 · Atlanta
+            Dec 13 · The Tabernacle ATL
           </div>
         </div>
 
@@ -28,8 +28,8 @@ export default function Poster() {
             {/* Poster image */}
             <div className="relative aspect-[3/4] overflow-hidden border-2 border-red grain-heavy">
               <Image
-                src="/WEEKEND FULL EVENTS.png"
-                alt="The Kickback · Weekend Full Events · Dec 11–13, Atlanta"
+                src="/ConcertLineUp.PNG"
+                alt="The Kickback Concert · Dec 13 · The Tabernacle ATL · Homixide Gang + Anycia · Trap Sushi, Manni Supreme, DJ Flowers"
                 fill
                 className="object-cover"
                 sizes="(min-width: 768px) 640px, 100vw"
@@ -38,13 +38,13 @@ export default function Poster() {
             {/* Caption strip */}
             <div className="mt-4 px-2 flex items-center justify-between">
               <div className="font-mono text-[10px] text-ink/60 uppercase tracking-[0.25em]">
-                ▸ save the date
+                ▸ doors 7pm
               </div>
               <div className="font-chunk text-lg md:text-xl uppercase leading-none text-ink">
-                Dec 11–13
+                Dec 13
               </div>
               <div className="font-mono text-[10px] uppercase tracking-[0.25em] px-2 py-1 text-cream bg-red">
-                Fri · Sat · Sun
+                Sunday Night
               </div>
             </div>
           </div>
