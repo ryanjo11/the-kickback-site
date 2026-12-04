@@ -7,7 +7,7 @@ import Community from "../components/Community";
 export const metadata = {
   title: "The Kickback Tickets · Atlanta · Dec 11–13",
   description:
-    "Ticket tiers and pricing for The Kickback Atlanta, December 11–13, 2026. Free opening-night skate session, general admission, VIP, and full-experience passes.",
+    "Ticket tiers and pricing for The Kickback Atlanta, December 11–13, 2026. Free Saturday skate session, free Sunday daytime programming, $5 GA floor, $15 GA balcony seated.",
 };
 
 type Tier = {
@@ -104,11 +104,11 @@ const days: Day[] = [
       },
       {
         code: "T-04",
-        name: "The Kickback Concert · GA",
+        name: "GA Floor Ticket",
         price: "$5",
         window: "7:00 PM – 11:00 PM",
         includes: [
-          "General admission concert access",
+          "General admission floor access",
           "Headline set + emerging talent",
           "Gaming lounge access",
           "Creator headshots",
@@ -118,12 +118,11 @@ const days: Day[] = [
       },
       {
         code: "T-05",
-        name: "The Kickback Concert · VIP",
+        name: "GA Balcony Seated Ticket",
         price: "$15",
         window: "7:00 PM – 11:00 PM",
         includes: [
-          "VIP concert access",
-          "Elevated viewing area",
+          "General admission balcony seated",
           "Headline set + emerging talent",
           "Gaming lounge access",
           "Creator headshots",
@@ -371,12 +370,12 @@ const matrixTiers: MatrixTier[] = [
     ticketUrl: "https://www.universe.com/events/the-kickback-tickets-PC17LZ",
   },
   {
-    code: "T-04", day: "SUN", dayDate: "12.13", name: "The Kickback Concert · GA", price: "$5",
+    code: "T-04", day: "SUN", dayDate: "12.13", name: "GA Floor Ticket", price: "$5",
     window: "7p–11p", accent: "hot",
     features: { gamingLounge: true, headshots: true, vendors: true, concertGA: true },
   },
   {
-    code: "T-05", day: "SUN", dayDate: "12.13", name: "The Kickback Concert · VIP", price: "$15",
+    code: "T-05", day: "SUN", dayDate: "12.13", name: "GA Balcony Seated Ticket", price: "$15",
     window: "7p–11p", accent: "hot",
     features: { gamingLounge: true, headshots: true, vendors: true, concertVIP: true },
   },
@@ -389,8 +388,8 @@ const matrixFeatures: { key: string; label: string; note?: string }[] = [
   { key: "gamingLounge", label: "Gaming Lounge Access", note: "All-day open play" },
   { key: "headshots", label: "Creator Headshots" },
   { key: "vendors", label: "Streetwear + Sneaker Vendors" },
-  { key: "concertGA", label: "Concert · GA Floor", note: "Sun · Headline + emerging talent" },
-  { key: "concertVIP", label: "Concert · VIP + Elevated View", note: "Sun · headline access" },
+  { key: "concertGA", label: "GA Floor Ticket", note: "Sun · Headline + emerging talent" },
+  { key: "concertVIP", label: "GA Balcony Seated Ticket", note: "Sun · headline access" },
 ];
 
 function tierColor(t: MatrixTier) {
