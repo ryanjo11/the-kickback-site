@@ -367,7 +367,7 @@ const matrixTiers: MatrixTier[] = [
     code: "T-03", day: "SUN", dayDate: "12.13", name: "The Kickback Daytime Programming", price: "Free with RSVP",
     window: "11a–6p", accent: "ice",
     features: { daytime: true, gamingLounge: true, headshots: true, vendors: true },
-    ticketUrl: "https://www.universe.com/events/the-kickback-tickets-PC17LZ",
+    ticketUrl: "https://www.universe.com/events/the-kickback-tickets-VGF36Z",
   },
   {
     code: "T-04", day: "SUN", dayDate: "12.13", name: "GA Floor Ticket", price: "$5",

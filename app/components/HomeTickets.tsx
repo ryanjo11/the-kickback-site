@@ -51,7 +51,7 @@ const tiers: Tier[] = [
     window: "11a–6p",
     venue: "The Tabernacle",
     accent: "ice",
-    ticketUrl: "https://www.universe.com/events/the-kickback-tickets-PC17LZ",
+    ticketUrl: "https://www.universe.com/events/the-kickback-tickets-VGF36Z",
   },
   {
     day: "SUN",
