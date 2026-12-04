@@ -41,7 +41,7 @@ const tentpoles: Tentpole[] = [
     num: "04",
     title: "Concert Experience",
     blurb:
-      "A-list touring artists and emerging talent on one stage. Past performers: Pusha T, JID, Baby Tate, G Herbo, NLE Choppa, Kenny Mason.",
+      "Headlining Sunday Dec 13: Homixide Gang + Anycia. DJ sets by Trap Sushi, Manni Supreme, and DJ Flowers. Past performers include Pusha T, JID, Baby Tate, G Herbo, NLE Choppa, Kenny Mason.",
     photo: "/past-events/gherbo.jpg",
     accent: "hot",
     rotate: "rotate-3",

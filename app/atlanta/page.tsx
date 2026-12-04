@@ -254,6 +254,9 @@ export default function AtlantaPage() {
                 <div className="text-sm text-frost/65 mt-1">
                   Doors 11am · concert 7pm – 11:30pm
                 </div>
+                <div className="text-sm text-[#4DD8F0] mt-2 font-mono tracking-wider">
+                  ▸ Headlining: Homixide Gang + Anycia
+                </div>
               </div>
             </div>
 

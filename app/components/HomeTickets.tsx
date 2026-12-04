@@ -12,6 +12,7 @@ type Tier = {
   dayDate: string;
   code: string;
   name: string;
+  subtitle?: string;
   price: string;
   window: string;
   venue: string;
@@ -59,6 +60,7 @@ const tiers: Tier[] = [
     dayDate: "12.13",
     code: "T-04",
     name: "GA Floor Ticket",
+    subtitle: "Homixide Gang + Anycia",
     price: "$5",
     window: "7p–11p",
     venue: "The Tabernacle",
@@ -71,6 +73,7 @@ const tiers: Tier[] = [
     dayDate: "12.13",
     code: "T-05",
     name: "GA Balcony Seated Ticket",
+    subtitle: "Homixide Gang + Anycia",
     price: "$15",
     window: "7p–11p",
     venue: "The Tabernacle",
@@ -142,6 +145,16 @@ export default function HomeTickets() {
                 <div className="font-chunk text-base md:text-lg uppercase leading-[1.1] text-ink">
                   {t.name}
                 </div>
+
+                {/* Subtitle (headliner for concert tiers) */}
+                {t.subtitle && (
+                  <div
+                    className="font-mono text-[10px] uppercase tracking-widest font-bold leading-tight"
+                    style={{ color }}
+                  >
+                    ▸ {t.subtitle}
+                  </div>
+                )}
 
                 {/* Window + venue */}
                 <div className="font-mono text-[10px] uppercase tracking-widest text-ink/55 leading-snug">

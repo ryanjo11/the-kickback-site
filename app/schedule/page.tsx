@@ -7,7 +7,7 @@ import Image from "next/image";
 export const metadata = {
   title: "The Kickback Schedule · Atlanta · Dec 11–13",
   description:
-    "The Kickback Atlanta run of show for December 11, 12, and 13, 2026. Opening-night skate session, panels, esports, creator programming, and a concert experience across three nights.",
+    "The Kickback Atlanta run of show for December 11, 12, and 13, 2026. Panels, skate, esports, creator programming, plus the Sunday concert at The Tabernacle headlined by Homixide Gang + Anycia.",
 };
 
 type Speaker = {
@@ -325,7 +325,7 @@ const days: Day[] = [
         time: "7:00 – 11:30 PM",
         timeMono: "7:00 PM",
         title: "DJ Sets + Artist Performances",
-        note: "The finale. DJ sets from DJ Flowers + Cleotrvppv, headline artist performance, and emerging talent. Four and a half hours of full-volume energy to close out The Kickback. Headline artist announcing soon.",
+        note: "The finale. Homixide Gang + Anycia headlining, with DJ sets from Trap Sushi, Manni Supreme, and DJ Flowers. Four and a half hours of full-volume energy to close out The Kickback.",
         kind: "concert",
         viewers: "45k",
       },
@@ -690,8 +690,8 @@ export default function SchedulePage() {
               The <span className="text-cyan">schedule.</span>
             </h1>
             <p className="mt-6 max-w-xl text-frost/70 leading-relaxed">
-              Three nights. Opening at the skate park. Closing at the Tabernacle. Panel
-              titles, speakers, and the headline artist announcing soon.
+              Three nights. Opening at the skate park. Closing at the Tabernacle with
+              Homixide Gang + Anycia. More speakers and panel details announcing soon.
             </p>
             <div className="mt-8">
               <Link
@@ -709,7 +709,7 @@ export default function SchedulePage() {
           <div className="max-w-4xl mx-auto px-6 md:px-10 text-center">
             <div className="inline-flex items-center gap-3 font-mono text-[10px] md:text-xs uppercase tracking-[0.3em] text-ice">
               <span className="w-1.5 h-1.5 bg-ice rounded-full animate-pulse" />
-              Speakers + headlining artist to be announced soon
+              Homixide Gang + Anycia headlining Sun 12/13 · more speakers announcing soon
             </div>
           </div>
         </section>

@@ -7,7 +7,7 @@ import Community from "../components/Community";
 export const metadata = {
   title: "The Kickback Tickets · Atlanta · Dec 11–13",
   description:
-    "Ticket tiers and pricing for The Kickback Atlanta, December 11–13, 2026. Free Saturday skate session, free Sunday daytime programming, $5 GA floor, $15 GA balcony seated.",
+    "Ticket tiers and pricing for The Kickback Atlanta, December 11–13, 2026. Free Saturday skate session, free Sunday daytime programming, $5 GA floor + $15 GA balcony seated for the Sunday concert featuring Homixide Gang + Anycia at The Tabernacle.",
 };
 
 type Tier = {
@@ -109,7 +109,8 @@ const days: Day[] = [
         window: "7:00 PM – 11:00 PM",
         includes: [
           "General admission floor access",
-          "Headline set + emerging talent",
+          "Headlining: Homixide Gang + Anycia",
+          "DJ sets: Trap Sushi, Manni Supreme, DJ Flowers",
           "Gaming lounge access",
           "Creator headshots",
           "Streetwear + sneaker vendors",
@@ -125,7 +126,8 @@ const days: Day[] = [
         window: "7:00 PM – 11:00 PM",
         includes: [
           "General admission balcony seated",
-          "Headline set + emerging talent",
+          "Headlining: Homixide Gang + Anycia",
+          "DJ sets: Trap Sushi, Manni Supreme, DJ Flowers",
           "Gaming lounge access",
           "Creator headshots",
           "Streetwear + sneaker vendors",
@@ -397,8 +399,8 @@ const matrixFeatures: { key: string; label: string; note?: string }[] = [
   { key: "gamingLounge", label: "Gaming Lounge Access", note: "All-day open play" },
   { key: "headshots", label: "Creator Headshots" },
   { key: "vendors", label: "Streetwear + Sneaker Vendors" },
-  { key: "concertGA", label: "GA Floor Ticket", note: "Sun · Headline + emerging talent" },
-  { key: "concertVIP", label: "GA Balcony Seated Ticket", note: "Sun · headline access" },
+  { key: "concertGA", label: "GA Floor Ticket", note: "Sun · Homixide Gang + Anycia headlining" },
+  { key: "concertVIP", label: "GA Balcony Seated Ticket", note: "Sun · Homixide Gang + Anycia headlining" },
 ];
 
 function tierColor(t: MatrixTier) {
@@ -739,8 +741,12 @@ export default function TicketsPage() {
                     G Herbo · NLE Choppa · Kenny Mason
                   </div>
                   <p className="mt-4 text-sm md:text-base text-ink/70 leading-relaxed max-w-xl">
-                    A snapshot of who&rsquo;s taken the Kickback stage before. The
-                    Sunday Dec 13 headlining artist is announcing soon.
+                    A snapshot of who&rsquo;s taken the Kickback stage before.
+                    Headlining this year on Sunday Dec 13:{" "}
+                    <span className="font-bold text-ink">
+                      Homixide Gang + Anycia
+                    </span>
+                    , with DJ sets by Trap Sushi, Manni Supreme, and DJ Flowers.
                   </p>
                 </div>
               </div>
