@@ -348,6 +348,7 @@ type MatrixTier = {
   day: "FRI" | "SAT" | "SUN";
   dayDate: string;
   name: string;
+  subtitle?: string;
   price: string;
   window: string;
   accent: "ice" | "hot" | "royal";
@@ -377,14 +378,16 @@ const matrixTiers: MatrixTier[] = [
     ticketUrl: "https://www.universe.com/events/the-kickback-tickets-VGF36Z",
   },
   {
-    code: "T-04", day: "SUN", dayDate: "12.13", name: "GA Floor Ticket", price: "$5",
+    code: "T-04", day: "SUN", dayDate: "12.13", name: "GA Floor Ticket",
+    subtitle: "Homixide Gang + Anycia", price: "$5",
     window: "7p–11p", accent: "hot",
     features: { gamingLounge: true, headshots: true, vendors: true, concertGA: true },
     ticketUrl: "https://www.ticketmaster.com/event/0E0065848B1B513A",
     disclaimer: "Ticket fees not included",
   },
   {
-    code: "T-05", day: "SUN", dayDate: "12.13", name: "GA Balcony Seated Ticket", price: "$15",
+    code: "T-05", day: "SUN", dayDate: "12.13", name: "GA Balcony Seated Ticket",
+    subtitle: "Homixide Gang + Anycia", price: "$15",
     window: "7p–11p", accent: "hot",
     features: { gamingLounge: true, headshots: true, vendors: true, concertVIP: true },
     ticketUrl: "https://www.ticketmaster.com/event/0E0065848B1B513A",
@@ -438,6 +441,14 @@ function TicketMatrixMobile() {
                 <div className="font-chunk text-xl uppercase leading-[1.1] text-ink">
                   {t.name}
                 </div>
+                {t.subtitle && (
+                  <div
+                    className="font-mono text-[10px] uppercase tracking-widest font-bold leading-tight mt-1"
+                    style={{ color }}
+                  >
+                    ▸ {t.subtitle}
+                  </div>
+                )}
                 <div className="font-mono text-[10px] uppercase tracking-widest text-ink/55 mt-1">
                   {t.window}
                 </div>
@@ -556,6 +567,15 @@ function TicketMatrix() {
                   <div className="font-display text-sm uppercase mt-1 leading-tight text-frost">
                     {t.name}
                   </div>
+                  {/* Subtitle (headliner) */}
+                  {t.subtitle && (
+                    <div
+                      className="font-mono text-[9px] uppercase tracking-widest font-bold mt-1 leading-tight"
+                      style={{ color }}
+                    >
+                      ▸ {t.subtitle}
+                    </div>
+                  )}
                   {/* Window */}
                   <div className="font-mono text-[9px] uppercase tracking-widest text-frost/50 mt-1">
                     {t.window}
@@ -715,6 +735,46 @@ export default function TicketsPage() {
 
             <TicketMatrixMobile />
             <TicketMatrix />
+
+            {/* Concert lineup poster — makes the Sunday headliners unmissable */}
+            <div className="mt-12 md:mt-16 relative">
+              <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-3 mb-6">
+                <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-ice">
+                  ● sunday concert · lineup
+                </div>
+                <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-frost/50">
+                  Dec 13 · The Tabernacle ATL
+                </div>
+              </div>
+              <div className="relative mx-auto max-w-xl">
+                <div className="paper-red-shadow relative -rotate-1 bg-cream p-3 pb-5">
+                  <div
+                    className="tape-cyan absolute -top-3 left-1/2 -translate-x-1/2 rotate-2"
+                    aria-hidden
+                  />
+                  <div className="relative aspect-[3/4] overflow-hidden border-2 border-red grain-heavy">
+                    <Image
+                      src="/ConcertLineUp.PNG"
+                      alt="The Kickback Concert · Dec 13 · Homixide Gang + Anycia · Trap Sushi, Manni Supreme, DJ Flowers"
+                      fill
+                      className="object-cover"
+                      sizes="(min-width: 768px) 576px, 100vw"
+                    />
+                  </div>
+                  <div className="mt-3 px-1 flex items-center justify-between">
+                    <div className="font-mono text-[10px] text-ink/60 uppercase tracking-[0.25em]">
+                      ▸ doors 7pm
+                    </div>
+                    <div className="font-chunk text-base md:text-lg uppercase leading-none text-ink">
+                      Homixide Gang + Anycia
+                    </div>
+                    <div className="font-mono text-[10px] uppercase tracking-[0.25em] px-2 py-1 text-cream bg-red">
+                      Sun Night
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
 
             {/* Past concert performers — social proof for ticket buyers */}
             <div className="mt-12 md:mt-16 paper-red-shadow bg-cream text-ink p-6 md:p-8">
