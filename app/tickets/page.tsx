@@ -115,6 +115,7 @@ const days: Day[] = [
           "Streetwear + sneaker vendors",
         ],
         accent: "hot",
+        ticketUrl: "https://www.ticketmaster.com/event/0E0065848B1B513A",
       },
       {
         code: "T-05",
@@ -129,6 +130,7 @@ const days: Day[] = [
           "Streetwear + sneaker vendors",
         ],
         accent: "hot",
+        ticketUrl: "https://www.ticketmaster.com/event/0E0065848B1B513A",
       },
     ],
   },
@@ -373,11 +375,13 @@ const matrixTiers: MatrixTier[] = [
     code: "T-04", day: "SUN", dayDate: "12.13", name: "GA Floor Ticket", price: "$5",
     window: "7p–11p", accent: "hot",
     features: { gamingLounge: true, headshots: true, vendors: true, concertGA: true },
+    ticketUrl: "https://www.ticketmaster.com/event/0E0065848B1B513A",
   },
   {
     code: "T-05", day: "SUN", dayDate: "12.13", name: "GA Balcony Seated Ticket", price: "$15",
     window: "7p–11p", accent: "hot",
     features: { gamingLounge: true, headshots: true, vendors: true, concertVIP: true },
+    ticketUrl: "https://www.ticketmaster.com/event/0E0065848B1B513A",
   },
 ];
 

@@ -7,7 +7,7 @@ import { useEffect } from "react";
  * when visitors click outbound links to our ticket vendor or application forms.
  *
  * Events fired:
- *   - ticket_click   (any posh.vip link)
+ *   - ticket_click   (any posh.vip, universe.com, or ticketmaster.com link)
  *   - application_click (any form.typeform.com link)
  *
  * Both are marked as conversion events in GA4 so Google Ads Smart Bidding
@@ -24,8 +24,18 @@ export default function AnalyticsEvents() {
       const gtag = (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
       if (typeof gtag !== "function") return;
 
-      if (href.includes("posh.vip")) {
+      if (
+        href.includes("posh.vip") ||
+        href.includes("universe.com") ||
+        href.includes("ticketmaster.com")
+      ) {
+        const vendor = href.includes("ticketmaster.com")
+          ? "ticketmaster"
+          : href.includes("universe.com")
+          ? "universe"
+          : "posh";
         gtag("event", "ticket_click", {
+          vendor,
           link_url: href,
           link_text: target.textContent?.trim().slice(0, 80) || "",
           page_path: window.location.pathname,

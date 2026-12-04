@@ -62,6 +62,7 @@ const tiers: Tier[] = [
     window: "7p–11p",
     venue: "The Tabernacle",
     accent: "hot",
+    ticketUrl: "https://www.ticketmaster.com/event/0E0065848B1B513A",
   },
   {
     day: "SUN",
@@ -72,6 +73,7 @@ const tiers: Tier[] = [
     window: "7p–11p",
     venue: "The Tabernacle",
     accent: "hot",
+    ticketUrl: "https://www.ticketmaster.com/event/0E0065848B1B513A",
   },
 ];
 
