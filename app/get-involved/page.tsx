@@ -74,7 +74,7 @@ const cards: Card[] = [
   },
   {
     eyebrow: "Cosplay Competition · Sun 12/13",
-    title: "Hit the stage. Take home $1K.",
+    title: "Sign Up for Cosplay Competition",
     blurb:
       "One winner, $1,000 prize. Open to all ages. Solo and groups welcome. Free to enter. 60-90 second stage walk at The Tabernacle.",
     photo: "/CosplayCompetition.JPG",
