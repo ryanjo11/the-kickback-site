@@ -34,9 +34,9 @@ const cards: Card[] = [
   },
   {
     eyebrow: "Creator All-Star Game · Sun 12/13",
-    title: "Compete in 2K, Tekken, or Street Fighter · $1,000 Prize",
+    title: "Compete in Tekken 8 or NBA 2K27 · $1,000 Prize",
     blurb:
-      "Pick your game, pick your console, go to war on the main stage. $1,000 prize. Rosters finalized Dec 2. Expect an email from the team by Dec 4.",
+      "Pick your game, pick your console, go to war on the main stage. $1,000 prize. Rosters are locked, email the team at partner@cxmmunitymedia.co to be added to the waitlist.",
     photo: "/creaatorallstargame.JPG",
     cta: "Register to Play →",
     href: "https://form.typeform.com/to/yUsbOQTR",
